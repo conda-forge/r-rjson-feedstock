@@ -3,7 +3,7 @@
 
 package:
   name: r-rjson
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 55034575c854ed657e6701da278c0fdea251479624d06a963b2e58461a5f0f48
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
